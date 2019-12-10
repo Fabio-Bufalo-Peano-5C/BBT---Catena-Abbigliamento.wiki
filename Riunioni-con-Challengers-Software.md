@@ -18,6 +18,6 @@ Gianluca Bozzo aggiunge dettagli alla proposta di progetto: a proposito del back
 
 Dopo esserci consultati, il colore scelto è **#482f8f**.
 
-Per finire, il budget di Challengers Team è limitato a 50mila euro.
+Per finire, il budget di Challengers Software è limitato a 50mila euro.
 
 
