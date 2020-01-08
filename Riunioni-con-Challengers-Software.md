@@ -8,6 +8,8 @@ Gianluca Bozzo, **Project Manager di Challengers Software**, presenta una richie
 
 La proposta viene accettata dopo aver stabilito un'idea generale di partenza.
 
+
+
 _Relazione 28/11/2019 -_
 _Inizio riunione con Challengers Software_
 
